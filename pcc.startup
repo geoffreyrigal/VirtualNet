@@ -1,0 +1,4 @@
+ip link set dev eth0 up
+
+# Adresse et passerelle obtenues par DHCP auprès de r_c
+dhclient eth0
